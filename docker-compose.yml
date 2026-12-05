@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "4000:4000"
+    environment:
+      JWT_SECRET: ${JWT_SECRET:-change-me}
+    volumes:
+      - orders-data:/data
+volumes:
+  orders-data:
